@@ -1,0 +1,46 @@
+seed: 42
+seeds: [42, 123, 7]
+
+dataset:
+  name: "cifar10"
+  root: "./data/raw"
+  num_workers: 0
+  batch_size: 128
+  subset_train: 5000
+  subset_test:  1000
+  val_split:    0.1
+
+model:
+  name: "resnet8"
+  num_classes: 10
+  layer_names: ["layer1", "layer2", "layer3", "layer4"]
+
+training:
+  epochs: 60
+  lr: 0.1
+  weight_decay: 0.0005
+  momentum: 0.9
+  scheduler: "cosine"
+
+probes:
+  log_every: 1
+  cka_every: 1
+  probe_batch_size: 256
+
+prediction:
+  method: "gradient_boosting"
+  lookahead: 5
+  patience: 5
+  n_estimators: 100
+  max_depth: 3
+  learning_rate: 0.1
+
+causal:
+  granger_maxlag: 5
+  alpha_uncorrected: 0.05
+
+results:
+  save_dir: "./results"
+  log_dir:        "./results/logs"
+  figures_dir:    "./results/figures"
+  checkpoints_dir: "./results/checkpoints"

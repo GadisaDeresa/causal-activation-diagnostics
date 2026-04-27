@@ -1,0 +1,11 @@
+.idea/
+
+__pycache__/
+*.py[cod]
+
+data/raw/
+
+results/checkpoints/
+
+.DS_Store
+Thumbs.db
