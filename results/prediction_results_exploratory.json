@@ -1,0 +1,56 @@
+{
+  "_warning": "EXPLORATORY single-run result. See prediction_cv_results.json for headline.",
+  "dynamics_file": "./results/logs\\cifar10_resnet8_seed123_dynamics.json",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auc": NaN
+  },
+  "overfit_epoch_true": 38,
+  "overfit_epoch_pred": 34,
+  "lookahead": 4,
+  "top_features": [
+    {
+      "feature": "act_layer3_std",
+      "importance": 0.21168888182103018
+    },
+    {
+      "feature": "act_layer2_sparsity",
+      "importance": 0.15729639945257598
+    },
+    {
+      "feature": "act_layer1_l2_norm",
+      "importance": 0.12279218284491063
+    },
+    {
+      "feature": "act_layer3_dead_frac",
+      "importance": 0.11646036440764046
+    },
+    {
+      "feature": "grad_layer2_grad_max",
+      "importance": 0.09997838255211693
+    },
+    {
+      "feature": "act_layer3_l2_norm",
+      "importance": 0.06515575356534985
+    },
+    {
+      "feature": "grad_layer4_vanishing_frac",
+      "importance": 0.05298794445446694
+    },
+    {
+      "feature": "act_layer2_dead_frac",
+      "importance": 0.04409267550242372
+    },
+    {
+      "feature": "train_acc",
+      "importance": 0.039882065764199094
+    },
+    {
+      "feature": "act_layer2_std",
+      "importance": 0.028328660230247053
+    }
+  ]
+}
